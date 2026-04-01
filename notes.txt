@@ -1,1 +1,7 @@
-Project notes and sample ideas
+Calculator Project Notes:
+
+-Addition
+-Subtraction
+-Multiplication
+-Division
+Use float numberts for decimal support
